@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="login-admin">
+  <h2>Acceso Admin</h2>
+  <input type="password" id="password" placeholder="Contraseña">
+  <button onclick="loginAdmin()">Entrar</button>
+</div>
+
+<div id="panel-admin" style="display:none;">
+  <h2>Panel de Administración</h2>
+
+  <input id="nombre" placeholder="Nombre del producto"><br>
+  <input id="descripcion" placeholder="Descripción"><br>
+  <input id="precio" type="number" placeholder="Precio"><br>
+  <input id="stock" type="number" placeholder="Stock"><br>
+
+  <button onclick="agregarProducto()">Agregar Producto</button>
+
+  <h3>Productos</h3>
+  <div id="lista-admin"></div>
+
+  <button onclick="logoutAdmin()">Salir</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
